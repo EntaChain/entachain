@@ -38,13 +38,19 @@
 <main>
 
 <section class="hero">
-  <div class="badge">Free quiz game</div>
-  <h1>Knowledge that turns into coins</h1>
-  <p>Answer correctly, earn coins and XP, level up and compete with every player in the daily tournament. No stakes, no gambling — just knowledge.</p>
-  <div class="cta">
-    <a class="btn btn-primary" href="play/">Play in browser 🎮</a>
-    <a class="btn btn-primary" href="#features">See the features</a>
-    <a class="btn btn-ghost" href="privacy-en.html">Privacy</a>
+  <div class="hero-copy">
+    <div class="badge">Free quiz game</div>
+    <h1>Knowledge that turns into coins</h1>
+    <p>Answer correctly, earn coins and XP, level up and compete with every player in the daily tournament. No stakes, no gambling — just knowledge.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="play/">Play in browser 🎮</a>
+      <a class="btn btn-primary" href="#features">See the features</a>
+      <a class="btn btn-ghost" href="privacy-en.html">Privacy</a>
+    </div>
+  </div>
+  <div class="hero-3d">
+    <canvas id="hero3d" aria-label="Interactive 3D scene with a brain and coins"></canvas>
+    <div class="hero-3d-hint">drag · click a coin <span id="hero3d-coins">🪙 0</span></div>
   </div>
 </section>
 
@@ -142,5 +148,7 @@
     <a href="mailto:entachain@gmail.com">entachain@gmail.com</a>
   </div>
 </footer>
+<script src="three.min.js" defer></script>
+<script src="hero3d.js" defer></script>
 </body>
 </html>
